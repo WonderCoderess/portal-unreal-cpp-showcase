@@ -97,9 +97,9 @@ The new showcase demonstrates the route **Deer ↔ Pharaoh ↔ Fern**, with mult
 
 ### Updated Project
 
-**[Bidirectional Level Transitions | Unreal Engine 5 C++](https://github.com/WonderCoderess/bidirectional-level-transitions-unreal-cpp)**
+[Explore the updated Bidirectional Level Transitions showcase](https://github.com/WonderCoderess/bidirectional-level-transitions-unreal-cpp) · [Watch the new demo on YouTube](https://youtu.be/QzJipN2WK8M)
 
-[▶ Watch the updated technical showcase on YouTube](https://youtu.be/QzJipN2WK8M)
+[Watch the full showcase on YouTube](https://youtu.be/QzJipN2WK8M)
 
 ## Repository Status
 
